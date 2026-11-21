@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>HemlockMC | Custom Minecraft Server (1.17 - 26.3)</title>
   <meta name="description" content="Join HemlockMC at play.hemlockmc.net. Online 24/7 for Minecraft 1.17 - 26.3 featuring a custom-made core plugin, throwing discs, and The Sift." />
+  <link rel="icon" type="image/png" href="hemlock.png" />
 
   <!-- Google Fonts: Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -48,9 +49,16 @@
     <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
       <!-- Brand -->
       <a href="#home" class="flex items-center gap-3 group">
-        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-electric-500/15 border border-electric-500/40 text-electric-400 font-mono font-bold text-lg transition group-hover:bg-electric-500 group-hover:text-white">
-          H
-        </span>
+        <div class="relative flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-electric-500/40 bg-electric-500/15 transition group-hover:border-electric-400">
+          <img
+            src="hemlock.png"
+            alt="HemlockMC Server Icon"
+            class="h-full w-full object-cover"
+            style="image-rendering: pixelated;"
+            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+          />
+          <span class="hidden font-mono text-lg font-bold text-electric-400">H</span>
+        </div>
         <span class="text-lg font-extrabold tracking-tight text-white">
           Hemlock<span class="text-electric-500">MC</span>
         </span>
@@ -111,6 +119,20 @@
     <!-- Hero Section -->
     <section id="home" class="relative mx-auto max-w-6xl px-4 pt-16 pb-20 sm:px-6 sm:pt-24 sm:pb-28">
       <div class="mx-auto max-w-3xl text-center">
+        <!-- Server Emblem -->
+        <div class="mb-6 flex justify-center">
+          <div class="relative flex h-20 w-20 sm:h-24 sm:w-24 items-center justify-center overflow-hidden rounded-2xl border border-electric-500/45 bg-card shadow-[0_0_40px_rgba(59,130,246,0.22)]">
+            <img
+              src="hemlock.png"
+              alt="HemlockMC Logo"
+              class="h-full w-full object-cover"
+              style="image-rendering: pixelated;"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <span class="hidden font-mono text-3xl font-extrabold text-electric-400">H</span>
+          </div>
+        </div>
+
         <!-- Status & Version Pills -->
         <div class="mb-7 flex flex-wrap items-center justify-center gap-3">
           <span class="inline-flex items-center gap-2 rounded-full border border-electric-500/35 bg-electric-500/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-electric-400">
@@ -329,8 +351,15 @@
         <div class="mt-10 grid gap-6 sm:grid-cols-2">
           <!-- Creator 1: LeonardoDCapitan -->
           <div class="flex items-center gap-5 rounded-2xl border border-white/10 bg-card p-6 transition hover:border-electric-500/50">
-            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-electric-500/40 bg-electric-500/15 font-mono text-xl font-extrabold text-electric-400">
-              LD
+            <div class="relative flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-electric-500/40 bg-electric-500/15">
+              <img
+                src="leo.png"
+                alt="LeonardoDCapitan Avatar"
+                class="h-full w-full object-cover"
+                style="image-rendering: pixelated;"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <span class="hidden font-mono text-xl font-extrabold text-electric-400">LD</span>
             </div>
             <div>
               <h3 class="text-lg font-bold text-white">LeonardoDCapitan</h3>
@@ -343,8 +372,15 @@
 
           <!-- Creator 2: speedgold2 -->
           <div class="flex items-center gap-5 rounded-2xl border border-white/10 bg-card p-6 transition hover:border-electric-500/50">
-            <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl border border-electric-500/40 bg-electric-500/15 font-mono text-xl font-extrabold text-electric-400">
-              SG
+            <div class="relative flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-electric-500/40 bg-electric-500/15">
+              <img
+                src="speed.png"
+                alt="speedgold2 Avatar"
+                class="h-full w-full object-cover"
+                style="image-rendering: pixelated;"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <span class="hidden font-mono text-xl font-extrabold text-electric-400">SG</span>
             </div>
             <div>
               <h3 class="text-lg font-bold text-white">speedgold2</h3>
